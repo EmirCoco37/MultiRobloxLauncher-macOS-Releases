@@ -17,7 +17,7 @@ Multi Roblox Launcher for macOS is a lightweight, native application designed to
 
 ## 📥 Download
 
-Download the latest version from the [GitHub Releases](https://github.com/EmirCoco37/MultiRobloxLauncher-macOS/releases) page.
+Download the latest version from the [GitHub Releases](https://github.com/EmirCoco37/MultiRobloxLauncher-macOS-Releases/releases) page.
 
 ## 📦 Installation
 
